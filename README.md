@@ -14,7 +14,7 @@ Most of my work sits where a business question meets data nobody has cleaned yet
 | Service pricing engine | Python MVP comparing pricing strategies for home-repair services, fed by web price signals | Working prototype; found and fixed a fee leak that collapsed all strategies to one price |
 | Competitor intelligence agent | Designed a 9-step LLM pipeline with a 38-attribute catalogue and a source audit trail | Design complete, pilot scoped on Brazilian retail |
 | Process diagnostic | Built a structured evidence base from stakeholder interviews at a large insurer | 78 validated records, 16-item roadmap |
-| Case-study generator | Python tool that turns project one-pagers into website and deck case studies | Tested on 4 real cases across 4 practices |
+| Case-study pipeline | Python generator for website and deck case studies, plus a review-hub prototype where practices submit, Marketing edits and both sign off before publishing | 4 real cases run through generator and review flow |
 
 Client names are withheld and client code is not published. Details are on the [portfolio site](https://fepaziani.github.io).
 
