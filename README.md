@@ -1,42 +1,37 @@
-### Hi, I'm Felipe Paziani
+## Felipe Paziani
 
-Data Analyst with an economist's training, based in São Paulo, Brazil. I work in business consulting at **Peers Consulting + Technology** and I'm finishing a **BSc in Economics at UNICAMP** (Dec 2026). Before that I was a Data Analyst at **Alvarez & Marsal** (Disputes & Investigations).
+Economist building data and AI tools. Business Consultant at Peers Consulting + Technology in São Paulo, previously Data Analyst at Alvarez & Marsal.
 
-Most of my work sits where a business question meets data nobody has cleaned yet: document extraction, pricing models, LLM pipelines and the analysis that turns them into decisions.
+Most of my work sits where a business question meets data nobody has cleaned yet.
 
-**Portfolio:** [fepaziani.github.io](https://fepaziani.github.io) · **LinkedIn:** [in/fepaziani](https://www.linkedin.com/in/fepaziani/)
+[Portfolio](https://fepaziani.github.io) · [LinkedIn](https://www.linkedin.com/in/fepaziani/)
 
-#### Selected work
+### What I've built
 
-| Project | What I did | Outcome |
+| Project | What it does | Result |
 |---|---|---|
-| Invoice extraction (A&M) | Trained a deep learning model that reads photos of Brazilian invoices and writes structured data | 1,000 invoices in ~10 min, down from ~1 week of consultant time |
-| Service pricing engine | Python MVP comparing pricing strategies for home-repair services, fed by web price signals | Working prototype; found and fixed a fee leak that collapsed all strategies to one price |
-| Competitor intelligence agent | Designed a 9-step LLM pipeline with a 38-attribute catalogue and a source audit trail | Design complete, pilot scoped on Brazilian retail |
-| Process diagnostic | Built a structured evidence base from stakeholder interviews at a large insurer | 78 validated records, 16-item roadmap |
-| Case-study pipeline | Python generator for website and deck case studies, plus a review-hub prototype where practices submit, Marketing edits and both sign off before publishing | 4 real cases run through generator and review flow |
+| Invoice extraction<br>Alvarez & Marsal | Deep learning model that reads low-quality photos of Brazilian invoices, separates invoices from sales receipts and extracts value and description for the finance entries and the forecast | Reviewing 1,000 invoices: about a week → 10 minutes |
+| Competitor mapping agent<br>Peers | LLM agent that maps competitors in home services (handyman work, appliance repair, upholstery cleaning), a market with no public database. Every fact keeps its source | Market research: one quarter → one week |
+| Finance reporting with a chatbot<br>Peers | ETL that unified an insurer's finance spreadsheets (R$100M+ budget) into a self-updating Looker Studio dashboard, with a chatbot that builds analyses on the cleaned data | Monthly report: about a month → one day |
+| Case-study generator<br>Peers | Python pipeline that turns a project one-pager into website and deck case studies, plus a review hub where the practice and Marketing both sign off | Four real cases run end to end |
 
-Client names are withheld and client code is not published. Details are on the [portfolio site](https://fepaziani.github.io).
+Client names and client code stay private. The write-ups are on the [portfolio](https://fepaziani.github.io).
 
-#### Public code
+### Public code
 
 | Repo | What it does |
 |---|---|
-| [ML.Data](https://github.com/fepaziani/ML.Data) | Custom spaCy NER model that extracts reference fields from messy Portuguese invoice text |
-| [text.similarity](https://github.com/fepaziani/text.similarity) | Semantic clustering of Portuguese documents (Ward linkage, silhouette-selected k) |
-| [CNPJ.API](https://github.com/fepaziani/CNPJ.API) | FastAPI service that enriches company-ID spreadsheets with public registry data |
-| [legal.download](https://github.com/fepaziani/legal.download) | Parallel retrieval of court documents with Selenium login and session reuse |
-| [SQL.Sales](https://github.com/fepaziani/SQL.Sales) | Top sale per salesperson with CTEs and window ranking |
+| [ML.Data](https://github.com/fepaziani/ML.Data) | spaCy NER model that pulls the description and the reference out of messy invoice lines (synthetic data) |
+| [text.similarity](https://github.com/fepaziani/text.similarity) | Groups Portuguese documents by meaning with spaCy vectors and Ward clustering, choosing the number of groups by silhouette score |
+| [CNPJ.API](https://github.com/fepaziani/CNPJ.API) | FastAPI service that fills a spreadsheet of Brazilian company IDs (CNPJ) with public registry data, within the source's rate limit |
+| [legal.download](https://github.com/fepaziani/legal.download) | Bulk download of court documents: Selenium logs in once, then the session is reused for parallel downloads |
 
-#### Toolkit
+### Toolkit
 
-Python (pandas, scikit-learn, deep learning) · SQL · Databricks · NLP and document extraction · LLM agents (Claude API) · web scraping · Looker Studio · Excel · econometrics
+Python (pandas, scikit-learn, spaCy, deep learning) · SQL (Databricks) · LLM agents and automation with Claude (API and Claude Code) · ETL · Looker Studio · Power BI · econometrics
 
-#### Currently
+### Now
 
-- DataTalksClub **Machine Learning Zoomcamp** (from Sep 2026), then **Data Engineering Zoomcamp** (from Jan 2027). Project repos will be pinned here.
-- Open to data analyst and analytics engineering roles, especially in credit, risk and fintech, in Brazil or abroad.
+Business Consultant at Peers Consulting + Technology. Open to data and applied AI roles, in Brazil or abroad.
 
-#### Languages
-
-Portuguese (native) · English (C2, EF SET 87/100) · French (learning)
+Portuguese (native) · English (C2, EF SET 87/100) · Spanish (B1) · French (A2)
