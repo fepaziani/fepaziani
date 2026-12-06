@@ -10,12 +10,12 @@ Most of my work sits where a business question meets data nobody has cleaned yet
 
 | Project | What it does | Result |
 |---|---|---|
-| Invoice extraction<br>Alvarez & Marsal | Deep learning model that reads low-quality photos of Brazilian invoices, separates invoices from sales receipts and extracts value and description for the finance entries and the forecast | Reviewing 1,000 invoices: about a week → 10 minutes |
-| Competitor mapping agent<br>Peers | LLM agent that maps competitors in home services (handyman work, appliance repair, upholstery cleaning), a market with no public database. Every fact keeps its source | Market research: one quarter → one week |
-| Finance reporting with a chatbot<br>Peers | ETL that unified an insurer's finance spreadsheets (R$100M+ budget) into a self-updating Looker Studio dashboard, with a chatbot that builds analyses on the cleaned data | Monthly report: about a month → one day |
+| Invoice extraction<br>Alvarez & Marsal<br>[open rebuild](https://github.com/fepaziani/invoice-photo-extraction) | Deep learning model that reads low-quality photos of Brazilian invoices, separates invoices from sales receipts and extracts value and description for the finance entries and the forecast | Reviewing 1,000 invoices: about a week → 10 minutes |
+| Competitor mapping agent<br>Peers<br>[open rebuild](https://github.com/fepaziani/competitor-mapping-agent) | LLM agent that maps competitors in home services (handyman work, appliance repair, upholstery cleaning), a market with no public database. Every fact keeps its source | Market research: one quarter → one week |
+| Finance reporting with a chatbot<br>Peers<br>[open rebuild](https://github.com/fepaziani/finance-reporting-chatbot) | ETL that unified an insurer's finance spreadsheets (R$100M+ budget) into a self-updating Looker Studio dashboard, with a chatbot that builds analyses on the cleaned data | Monthly report: about a month → one day |
 | Case-study generator<br>Peers | Python pipeline that turns a project one-pager into website and deck case studies, plus a review hub where the practice and Marketing both sign off | Four real cases run end to end |
 
-Client names and client code stay private. The write-ups are on the [portfolio](https://fepaziani.github.io).
+Client names, data and code stay private. The first three have open rebuilds, written from scratch on synthetic or fictional data, with tests and measured results. The write-ups are on the [portfolio](https://fepaziani.github.io).
 
 ### Public code
 
